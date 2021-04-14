@@ -4,7 +4,7 @@
 * Additionally we have made a new release, that contains many bug fixes, new features, better high- and low-dpi support and performance improvements.
 
 ***
-# wxMaxima 
+# ![The wxMaxima logo](https://raw.githubusercontent.com/wxMaxima-developers/wxmaxima/main/info/wxMaximaLogo.png) wxMaxima
 wxMaxima is a document based interface for the computer algebra system [Maxima](https://maxima.sourceforge.io/).
 wxMaxima provides menus and dialogs for many common Maxima commands, autocompletion, inline plots and simple animations.
 Screenshots and documentation can be found at [https://wxmaxima-developers.github.io/wxmaxima/](https://wxmaxima-developers.github.io/wxmaxima/).
