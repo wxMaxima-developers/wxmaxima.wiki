@@ -1,4 +1,19 @@
 # News
 20181026:
-* wxMaxima has moved to a new location due to the fact that it now is administrated by a team.
-* Additionally we have made a new release that contains many bug fixes, new features, better high- and low-dpi support and performance improvements.
+* wxMaxima has moved to a new [location](https://wxmaxima-developers.github.io/wxmaxima/index.html) due to the fact that it now is administrated by a [team](https://github.com/wxMaxima-developers/wxmaxima/graphs/contributors).
+* Additionally we have made a new release, that contains many bug fixes, new features, better high- and low-dpi support and performance improvements.
+
+***
+# wxMaxima 
+wxMaxima is a document based interface for the computer algebra system [Maxima](https://maxima.sourceforge.io/).
+wxMaxima provides menus and dialogs for many common Maxima commands, autocompletion, inline plots and simple animations.
+Screenshots and documentation can be found at [https://wxmaxima-developers.github.io/wxmaxima/](https://wxmaxima-developers.github.io/wxmaxima/).
+wxMaxima is distributed under the [GPL license](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html).
+
+wxMaxima uses wxWidgets and runs natively on Windows, mac OS, Linux and other platforms.
+wxMaxima is included with the Windows and the Macintosh [installer](https://wxmaxima-developers.github.io/wxmaxima/download.html) for Maxima.
+Packages are also available for many Linux distributions.
+Instructions on where to get a complete Maxima package from, can be found at [https://maxima.sourceforge.io/download.html](https://maxima.sourceforge.io/download.html).
+Information on how to compile wxMaxima from source instead, can be found at [https://github.com/wxMaxima-developers/wxmaxima/blob/main/Compiling.md](https://github.com/wxMaxima-developers/wxmaxima/blob/main/Compiling.md).
+
+For more information about Maxima, visit [https://maxima.sourceforge.io/](https://maxima.sourceforge.io/).
