@@ -50,3 +50,6 @@ If this option isn’t set wxMaxima behaves more like a modern cellphone app:
 
 * Files are saved automatically on exit
 * And the file will automatically be saved every 3 minutes.
+
+# Further reading
+* [ [[[wxMaxima] Configuration file|[wxMaxima] Configuration file]] ]
