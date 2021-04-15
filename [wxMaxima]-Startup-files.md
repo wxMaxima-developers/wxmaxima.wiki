@@ -7,4 +7,5 @@ These files are in the Maxima user directory (usually `maxima` in Windows, `.max
 The location can be found with the command: `maxima_userdir;`
 
 # Further reading
+* [ [[[wxMaxima] Configuration file|[wxMaxima] Configuration file]] ]
 * [ [[Learn more about .mac files|[wxMaxima] File Format .mac]] ]
