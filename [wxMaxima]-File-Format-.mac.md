@@ -9,3 +9,6 @@ You can be use `.mac` files for writing your own library of macros. But since th
 
 # Note
 Although the file `Quadratic.mac` has an usual Maxima extension (`.mac`), it can only be read by wxMaxima, since the command `wxdraw2d()` is a wxMaxima-extension to Maxima.
+
+# Further reading
+* [ [[Learn more about wxMaxima file formats|[wxMaxima] File Format]] ]
