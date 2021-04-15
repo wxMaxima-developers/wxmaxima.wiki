@@ -130,7 +130,7 @@ In this case the following symbols are supported:
 
 # Unicode characters
 
-If a special symbol isn’t in the list it is possible to input arbitrary Unicode characters by pressing `ESC` `[number of the character (hexadecimal)]` `ESC`.
+If a special symbol isn’t in the list it is possible to input arbitrary [[Unicode|[wxMaxima] Unicode (UTF) support]] characters by pressing `ESC` `[number of the character (hexadecimal)]` `ESC`.
 
 `ESC` `61` `ESC` therefore results in an `a`.
 
