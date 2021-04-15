@@ -1,7 +1,7 @@
 Maxima allows Unicode, if it was compiled using a Lisp compiler that either supports Unicode or that doesn’t care about the font encoding.
 As at least one of this pair of conditions is likely to be true.
 
-wxMaxima provides a method of entering Greek characters using the keyboard.
+wxMaxima provides a method of [[entering symbolic characters|[Help] Input Type Symbol Character]] using the keyboard.
 
 # Unicode
 Computers traditionally stored characters in 8-bit values.
