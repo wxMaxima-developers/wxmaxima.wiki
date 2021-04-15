@@ -7,6 +7,7 @@
 # ![The wxMaxima logo](https://raw.githubusercontent.com/wxMaxima-developers/wxmaxima/main/info/wxMaximaLogo.png) wxMaxima
 ## What wxMaxima is
 wxMaxima is a document based graphical user interface (`GUI`), that provides the full functionality and flexibility for the computer algebra system (`CAS`) [Maxima](https://maxima.sourceforge.io/).
+The calculations that are entered in wxMaxima are performed by the Maxima command-line tool in the background.
 wxMaxima allows one to use all of Maxima’s functions and is one of the most popular `GUI`’s for Maxima.
 
 ## What wxMaxima offers
