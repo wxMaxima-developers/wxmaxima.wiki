@@ -12,6 +12,6 @@ Common names of the program that opens the network connection would be `sbcl`, `
 
 On Un*x computers another possible reason would be that the loopback network that provides network connections between two programs in the same computer isn’t properly configured.
 
-# Possible Cure
+# Possible cure
 Check the firewall and unblock the communication between wxMaxima and Maxima.
 The default port used for the communication between wxMaxima and Maxima is configurable in the application settings and by default set to be `49152`.
