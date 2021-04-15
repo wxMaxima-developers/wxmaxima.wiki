@@ -17,3 +17,6 @@ It it is possible to rename the `.wxmx` file to a `.txt` file and to use a text 
 Before and after that text you will see some unreadable binary contents in the text editor).
 
 If a text file containing only this contents (e.g. copy and paste this text into a new file) is saved as a file ending in `.xml`, wxMaxima will know how to recover the text of the document from it.
+
+# Further reading
+* [ [[Learn more about wxMaxima file formats|[wxMaxima] File Format]] ]
