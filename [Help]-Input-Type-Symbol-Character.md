@@ -67,66 +67,68 @@ In this case the following symbols are supported:
 
 # Mathematical Symbols
 
-|Keys to enter|Symbol|
-|-------------|---|
-|hbar         |Planck’s constant: a h with a horizontal bar above it|
-|Hbar         |a H with a horizontal bar above it|
-|2            |squared|
-|3            |to the power of three|
-|/2           |1/2|
-|partial      |partial sign (the d of dx/dt)|
-|integral     |integral sign|
-|sq           |square root|
-|ii           |imaginary|
-|ee           |element|
-|in           |in|
-|impl         |implies|
-|implies      |implies|
-|inf          |infinity|
-|empty        |empty|
-|TB           |big triangle right|
-|tb           |small triangle right|
-|and          |and|
-|or           |or|
-|xor          |xor|
-|nand         |nand|
-|nor          |nor|
-|equiv        |equivalent to|
-|not          |not|
-|union        |union|
-|inter        |intersection|
-|subseteq     |subset or equal|
-|subset       |subset|
-|notsubseteq  |not subset or equal|
-|notsubset    |not subset|
-|approx       |approximately|
-|propto       |proportional to|
-|neq          |not equal to|
-|!=           |not equal to|
-|/=           |not equal to|
-|#            |not equal to|
-|+/-          |a plus/minus sign|
-|pm           |a plus/minus sign|
-|<=           |equal or less than|
-|leq          |equal or less than|
-|>=           |equal or greater than|
-|geq          |qual or greater than|
-|<<           |much less than|
-|ll           |much less than|
-|>>           |much greater than|
-|gg           |much greater than|
-|qed          |end of proof|
-|nabla        |a nabla operator|
-|sum          |sum sign|
-|prod         |product sign|
-|exists       |there exists sign|
-|nexists      |there is no sign|
-|parallel     |a parallel sign|
-|perp         |a perpendicular sign|
-|leadsto      |a leads to sign|
-|->           |a right arrow|
-|–>           |a long right arrow|
-|             ||
+Symbol|Keys to enter|Symbol description|
+|-----|-------------|---|
+|ℏ    |hb           |Planck’s constant: a h with a horizontal bar above it|
+|Ħ    |Hbar         |a H with a horizontal bar above it|
+|    |2            |squared|
+|    |3            |to the power of three|
+|½    |/2           |1/2|
+|∂    |partial      |partial sign (the d of dx/dt)|
+|∫    |integral     |integral sign|
+|√    |sq           |square root|
+|ⅈ    |ii           |imaginary|
+|ⅇ    |ee           |element|
+|∈    |in           |in|
+|⇒    |impl         |implies|
+|⇒    |implies      |implies|
+|∞    |inf          |infinity|
+|∅    |empty        |empty|
+|▶    |TB           |big triangle right|
+|▸    |tb           |small triangle right|
+|⋀    |and          |and|
+|⋁    |or           |or|
+|⊻    |xor          |xor|
+|⊼    |nand         |nand|
+|⊽    |nor          |nor|
+|⇔    |equiv        |equivalent to|
+|¬    |not          |not|
+|⋃    |union        |union|
+|⋂    |inter        |intersection|
+|⊆    |subseteq     |subset or equal|
+|⊂    |subset       |subset|
+|⊈    |notsubseteq  |not subset or equal|
+|⊄    |notsubset    |not subset|
+|≅    |approx       |approximately|
+|∝    |propto       |proportional to|
+|≠    |neq          |not equal to|
+|≠    |!=           |not equal to|
+|≠    |/=           |not equal to|
+|≠    |#            |not equal to|
+|±    |+/-          |a plus/minus sign|
+|±    |pm           |a plus/minus sign|
+|≤    |<=           |equal or less than|
+|≤    |leq          |equal or less than|
+|≥    |>=           |equal or greater than|
+|≥    |geq          |qual or greater than|
+|≪    |<<           |much less than|
+|≪    |ll           |much less than|
+|≫    |>>           |much greater than|
+|≫    |gg           |much greater than|
+|∎    |qed          |end of proof|
+|∇    |nabla        |a nabla operator|
+|∑    |sum          |sum sign|
+|∏    |prod         |product sign|
+|∏    |product      |product sign|
+|∃    |exists       |there exists sign|
+|∄    |nexists      |there is no sign|
+|∥    |parallel     |a parallel sign|
+|⟂    |perp         |a perpendicular sign|
+|⟂    |perpendicular|a perpendicular sign|
+|↝    |leadsto      |a leads to sign|
+|→    |->           |a right arrow|
+|⟶    |-->          |a long right arrow|
+|    |             ||
 
 # Unicode characters
 
