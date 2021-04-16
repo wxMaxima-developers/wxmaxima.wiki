@@ -151,11 +151,38 @@ Plain URLs and URLs in angle brackets will automatically get turned into links.
 [\[GitHub\] wxMaxima Wiki]:                          [GitHub]-wxMaxima-Wiki#add-to-the-wxmaxima-wiki
 
 ### Syntax highlighting
+Sadly, GitHub does not provide full blown wiki functionality and does not offer specific wxMaxima- or Maxima-code highlight option.
 
+<!--
+    Poor samples of the resulting highlight but the
+    user can easily double-click and replace the content.
+-->
+``````
 ```javascript
-/* programming keywords */
+/* The_best_highlights_for_wxMaxima_or_Maxima_code_that_GitHub_provides */
 ```
+``````
 
+``````
 ```latex
-% LaTeX and TeX 
+% LaTeX_and_TeX_highlights
 ```
+``````
+
+``````
+```html
+<!-- html_highlights -->
+```
+``````
+
+``````
+```markdown
+markdown_highlights
+```
+``````
+
+``````
+```none
+No_highlights
+```
+``````
