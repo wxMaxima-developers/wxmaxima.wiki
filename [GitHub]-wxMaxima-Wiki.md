@@ -97,3 +97,65 @@ If you need very fancy stuff you can also take a look at the editing options pro
 # Possible cure
 <!-- Postulate a simple solution. -->
 ```
+
+## Details
+
+### Linking
+Different kinds of links are possible.
+
+```markdown
+Inline:
+[[GitHub] wxMaxima Wiki]([GitHub]-wxMaxima-Wiki#add-to-the-wxmaxima-wiki)
+
+Reference:
+[[GitHub] wxMaxima-Wiki][\[GitHub\] wxMaxima-Wiki]
+
+Number:
+[[GitHub]-wxMaxima-Wiki][1]
+
+Linktext:
+[\[GitHub\] wxMaxima Wiki]
+
+Plain URLs and URLs in angle brackets will automatically get turned into links. 
+* https://github.com/wxMaxima-developers/wxmaxima/wiki/%5BGitHub%5D-wxMaxima-Wiki#add-to-the-wxmaxima-wiki
+* <https://github.com/wxMaxima-developers/wxmaxima/wiki/%5BGitHub%5D-wxMaxima-Wiki#add-to-the-wxmaxima-wiki>.
+
+<!-- Horizontal line without reason. -->
+***
+<!-- Horizontal line without reason. -->
+
+<!-- Hidden but working links as used by Reference-Links, Number-Links, Linktext-Links -->
+[\[GitHub\] wxMaxima-Wiki]:                          [GitHub]-wxMaxima-Wiki#add-to-the-wxmaxima-wiki
+[1]:                                                 [GitHub]-wxMaxima-Wiki#add-to-the-wxmaxima-wiki
+[\[GitHub\] wxMaxima Wiki]:                          [GitHub]-wxMaxima-Wiki#add-to-the-wxmaxima-wiki
+```
+Inline:
+[[GitHub] wxMaxima Wiki]([GitHub]-wxMaxima-Wiki#add-to-the-wxmaxima-wiki)
+
+Reference:
+[[GitHub] wxMaxima-Wiki][\[GitHub\] wxMaxima-Wiki]
+
+Number:
+[[GitHub]-wxMaxima-Wiki][1]
+
+Linktext:
+[\[GitHub\] wxMaxima Wiki]
+
+Plain URLs and URLs in angle brackets will automatically get turned into links. 
+* https://github.com/wxMaxima-developers/wxmaxima/wiki/%5BGitHub%5D-wxMaxima-Wiki#add-to-the-wxmaxima-wiki
+* <https://github.com/wxMaxima-developers/wxmaxima/wiki/%5BGitHub%5D-wxMaxima-Wiki#add-to-the-wxmaxima-wiki>.
+
+<!-- Hidden but working links as used by Reference-Links, Number-Links, Linktext-Links -->
+[\[GitHub\] wxMaxima-Wiki]:                          [GitHub]-wxMaxima-Wiki#add-to-the-wxmaxima-wiki
+[1]:                                                 [GitHub]-wxMaxima-Wiki#add-to-the-wxmaxima-wiki
+[\[GitHub\] wxMaxima Wiki]:                          [GitHub]-wxMaxima-Wiki#add-to-the-wxmaxima-wiki
+
+### Syntax highlighting
+
+```javascript
+/* programming keywords */
+```
+
+```latex
+% LaTeX and TeX 
+```
