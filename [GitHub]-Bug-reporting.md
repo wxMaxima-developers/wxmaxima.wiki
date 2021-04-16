@@ -25,7 +25,7 @@ Tell what you await and how it should be like if the bug is solved.
 
 To file an issue you should choose a meaningful but short title for your issue.
 Provide all information which you can gather, as structured as possible.
-File your issue under [https://github.com/wxMaxima-developers/wxmaxima/issues](https://github.com/wxMaxima-developers/wxmaxima/issues).
+File your issue under [https://github.com/wxMaxima-developers/wxmaxima/issues](https://github.com/wxMaxima-developers/wxmaxima/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc).
 
 Developers may will have to ask future questions, stay tuned on to solve your issue together with professionals.
 
