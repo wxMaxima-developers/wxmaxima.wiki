@@ -8,127 +8,126 @@ In this case the following symbols are supported:
 # Greek characters
 
 ## Lower case
-|Key|Greek letter|Symbol|
-|---|------------|------|
-| a | alpha      | α    |
-| b | beta       | β    |
-| g | gamma      | γ    |
-| d | delta      | δ    |
-| e | epsilon    | ε    |
-| z | zeta       | ζ    |
-| h | eta        | η    |
-| q | theta      | θ    |
-| i | iota       | ι    |
-| k | kappa      | κ    |
-| l | lambda     | λ    |
-| m | mu         | μ    |
-| n | nu         | ν    |
-| x | xi         | ξ    |
-| om| omicron    | o    |
-| pi| pi         | π    |
-| r | rho        | ρ    |
-| s | sigma      | σ    |
-| t | tau        | τ    |
-| u | upsilon    | υ    |
-| f | phi        | φ    |
-| c | chi        | χ    |
-| y | psi        | ψ    |
-| o | omega      | ω    |
-|  | |      |
+| Greek letter | Key to press | Symbol |
+|--------------|:------------:|-------:|
+| alpha        |       a      |      α |
+| beta         |       b      |      β |
+| gamma        |       g      |      γ |
+| delta        |       d      |      δ |
+| epsilon      |       e      |      ε |
+| zeta         |       z      |      ζ |
+| eta          |       h      |      η |
+| theta        |       q      |      θ |
+| iota         |       i      |      ι |
+| kappa        |       k      |      κ |
+| lambda       |       l      |      λ |
+| mu           |       m      |      μ |
+| nu           |       n      |      ν |
+| xi           |       x      |      ξ |
+| omicron      |      om      |      o |
+| pi           |      pi      |      π |
+| rho          |       r      |      ρ |
+| sigma        |       s      |      σ |
+| tau          |       t      |      τ |
+| upsilon      |       u      |      υ |
+| phi          |       f      |      φ |
+| chi          |       c      |      χ |
+| psi          |       y      |      ψ |
+| omega        |       o      |      ω |
+|              |              |        |
 
 ## Upper case
-|Key|Greek letter|Symbol|
-|---|------------|------|
-| A | Alpha      | A    |
-| B | Beta       | B    |
-| G | Gamma      | Γ    |
-| D | Delta      | ∆    |
-| E | Epsilon    | E    |
-| Z | Zeta       | Z    |
-| H | Eta        | H    |
-| T | Theta      | Θ    |
-| I | Iota       | I    |
-| K | Kappa      | K    |
-| L | Lambda     | Λ    |
-| M | Mu         | M    |
-| N | Nu         | N    |
-| X | Xi         | Ξ    |
-| Om| Omicron    | o    |
-| P | Pi         | Π    |
-| R | Rho        | P    |
-| S | Sigma      | Σ    |
-| T | Tau        | T    |
-| U | Upsilon    | Υ    |
-| P | Phi        | Φ    |
-| C | Chi        | X    |
-| Y | Psi        | Ψ    |
-| O | Omega      | Ω    |
-|  | |      |
+| Greek letter | Key to press | Symbol |
+|--------------|:------------:|-------:|
+| Alpha        |       A      |      A |
+| Beta         |       B      |      B |
+| Gamma        |       G      |      Γ |
+| Delta        |       D      |      ∆ |
+| Epsilon      |       E      |      E |
+| Zeta         |       Z      |      Z |
+| Eta          |       H      |      H |
+| Theta        |       T      |      Θ |
+| Iota         |       I      |      I |
+| Kappa        |       K      |      K |
+| Lambda       |       L      |      Λ |
+| Mu           |       M      |      M |
+| Nu           |       N      |      N |
+| Xi           |       X      |      Ξ |
+| Omicron      |      Om      |      o |
+| Pi           |       P      |      Π |
+| Rho          |       R      |      P |
+| Sigma        |       S      |      Σ |
+| Tau          |       T      |      T |
+| Upsilon      |       U      |      Υ |
+| Phi          |       P      |      Φ |
+| Chi          |       C      |      X |
+| Psi          |       Y      |      Ψ |
+| Omega        |       O      |      Ω |
+|              |              |        |
 
 # Mathematical Symbols
-
-Symbol|Keys to enter|Symbol description|
-|-----|-------------|---|
-|ℏ    |hb           |Planck’s constant: a h with a horizontal bar above it|
-|Ħ    |Hbar         |a H with a horizontal bar above it|
-|    |2            |squared|
-|    |3            |to the power of three|
-|½    |/2           |1/2|
-|∂    |partial      |partial sign (the d of dx/dt)|
-|∫    |integral     |integral sign|
-|√    |sq           |square root|
-|ⅈ    |ii           |imaginary|
-|ⅇ    |ee           |element|
-|∈    |in           |in|
-|⇒    |impl         |implies|
-|⇒    |implies      |implies|
-|∞    |inf          |infinity|
-|∅    |empty        |empty|
-|▶    |TB           |big triangle right|
-|▸    |tb           |small triangle right|
-|⋀    |and          |and|
-|⋁    |or           |or|
-|⊻    |xor          |xor|
-|⊼    |nand         |nand|
-|⊽    |nor          |nor|
-|⇔    |equiv        |equivalent to|
-|¬    |not          |not|
-|⋃    |union        |union|
-|⋂    |inter        |intersection|
-|⊆    |subseteq     |subset or equal|
-|⊂    |subset       |subset|
-|⊈    |notsubseteq  |not subset or equal|
-|⊄    |notsubset    |not subset|
-|≅    |approx       |approximately|
-|∝    |propto       |proportional to|
-|≠    |neq          |not equal to|
-|≠    |!=           |not equal to|
-|≠    |/=           |not equal to|
-|≠    |#            |not equal to|
-|±    |+/-          |a plus/minus sign|
-|±    |pm           |a plus/minus sign|
-|≤    |<=           |equal or less than|
-|≤    |leq          |equal or less than|
-|≥    |>=           |equal or greater than|
-|≥    |geq          |qual or greater than|
-|≪    |<<           |much less than|
-|≪    |ll           |much less than|
-|≫    |>>           |much greater than|
-|≫    |gg           |much greater than|
-|∎    |qed          |end of proof|
-|∇    |nabla        |a nabla operator|
-|∑    |sum          |sum sign|
-|∏    |prod         |product sign|
-|∏    |product      |product sign|
-|∃    |exists       |there exists sign|
-|∄    |nexists      |there is no sign|
-|∥    |parallel     |a parallel sign|
-|⟂    |perp         |a perpendicular sign|
-|⟂    |perpendicular|a perpendicular sign|
-|↝    |leadsto      |a leads to sign|
-|→    |->           |a right arrow|
-|⟶    |-->          |a long right arrow|
-|    |             ||
+| Keys to press | Symbol | Symbol description                                    |
+|---------------|:------:|-------------------------------------------------------|
+| !=            |    ≠   | not equal to                                          |
+| #             |    ≠   | not equal to                                          |
+| /=            |    ≠   | not equal to                                          |
+| /2            |    ½   | 1/2                                                   |
+| +/-           |    ±   | a plus/minus sign                                     |
+| <<            |    ≪   | much less than                                        |
+| <=            |    ≤   | equal or less than                                    |
+| ->            |    →   | a right arrow                                         |
+| -->           |    ⟶   | a long right arrow                                    |
+| >=            |    ≥   | equal or greater than                                 |
+| >>            |    ≫   | much greater than                                     |
+| 2             |        | squared                                               |
+| 3             |        | to the power of three                                 |
+| and           |    ⋀   | and                                                   |
+| approx        |    ≅   | approximately                                         |
+| ee            |    ⅇ   | element                                               |
+| empty         |    ∅   | empty                                                 |
+| equiv         |    ⇔   | equivalent to                                         |
+| exists        |    ∃   | there exists sign                                     |
+| geq           |    ≥   | qual or greater than                                  |
+| gg            |    ≫   | much greater than                                     |
+| hb            |    ℏ   | Planck’s constant: a h with a horizontal bar above it |
+| Hbar          |    Ħ   | a H with a horizontal bar above it                    |
+| ii            |    ⅈ   | imaginary                                             |
+| impl          |    ⇒   | implies                                               |
+| implies       |    ⇒   | implies                                               |
+| in            |    ∈   | in                                                    |
+| inf           |    ∞   | infinity                                              |
+| integral      |    ∫   | integral sign                                         |
+| inter         |    ⋂   | intersection                                          |
+| leadsto       |    ↝   | a leads to sign                                       |
+| leq           |    ≤   | equal or less than                                    |
+| ll            |    ≪   | much less than                                        |
+| nabla         |    ∇   | a nabla operator                                      |
+| nand          |    ⊼   | nand                                                  |
+| neq           |    ≠   | not equal to                                          |
+| nexists       |    ∄   | there is no sign                                      |
+| nor           |    ⊽   | nor                                                   |
+| not           |    ¬   | not                                                   |
+| notsubset     |    ⊄   | not subset                                            |
+| notsubseteq   |    ⊈   | not subset or equal                                   |
+| or            |    ⋁   | or                                                    |
+| parallel      |    ∥   | a parallel sign                                       |
+| partial       |    ∂   | partial sign (the d of dx/dt)                         |
+| perp          |    ⟂   | a perpendicular sign                                  |
+| perpendicular |    ⟂   | a perpendicular sign                                  |
+| pm            |    ±   | a plus/minus sign                                     |
+| prod          |    ∏   | product sign                                          |
+| product       |    ∏   | product sign                                          |
+| propto        |    ∝   | proportional to                                       |
+| qed           |    ∎   | end of proof                                          |
+| sq            |    √   | square root                                           |
+| subset        |    ⊂   | subset                                                |
+| subseteq      |    ⊆   | subset or equal                                       |
+| sum           |    ∑   | sum sign                                              |
+| TB            |    ▶   | big triangle right                                    |
+| tb            |    ▸   | small triangle right                                  |
+| union         |    ⋃   | union                                                 |
+| xor           |    ⊻   | xor                                                   |
+|               |        |                                                       |
 
 # Unicode characters
 
