@@ -197,3 +197,13 @@ No_highlights
 ```none
 No_highlights
 ```
+
+### Video Youtube
+Please do not use this.
+Because no one can translate it nor use it when offline.
+
+```markdown
+[![IMAGE_ALT_TEXT_HERE](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](http://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
+```
+
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/0cIp6LYn2Y4/0.jpg)](http://www.youtube.com/watch?v=0cIp6LYn2Y4)
