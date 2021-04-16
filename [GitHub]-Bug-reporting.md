@@ -28,3 +28,39 @@ Provide all information which you can gather, as structured as possible.
 File your issue under [https://github.com/wxMaxima-developers/wxmaxima/issues](https://github.com/wxMaxima-developers/wxmaxima/issues).
 
 Developers may will have to ask future questions, stay tuned on to solve your issue together with professionals.
+
+## Example for bug reporting
+
+`[Bug] wxMaxima does not react when swiping with finger on screen.`
+
+```none
+wxMaxima version: ?
+using wxWidgets version: ?
+Maxima version: N.NN.N
+Maxima build date: YYYY-MM-DD HH:mm:ss
+Host type: ???_??-???-mingwNN
+System type: Running System ?
+Lisp implementation type: ????
+Lisp implementation version: N.N.N
+wxMaxima's idea of the directory layout is:
+User configuration dir: ?
+Help dir: ?
+
+version=N.NN.N
+timestamp=YYYY-MM-DD HH:mm:ss
+host=???_??-???-mingwNN
+lisp_name=SBCL
+lisp_version=N.N.N
+maxima_userdir=
+maxima_tempdir=
+maxima_objdir=
+maxima_frontend=wxMaxima
+maxima_frontend_version=false
+
+I am swiping with my finger on the screen of my desktop computer while wxMaxima is closed.
+wxMaxima does not react, and after a while the computer turns into standby mode.
+
+I think wxMaxima should solve all my problems, by it self, when I swipe my screen.
+
+Thank's a lot for looking into that.
+```
