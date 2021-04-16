@@ -30,7 +30,7 @@ wxMaxima’s TeX and HTML output will also recognize `=>` and replace it by the 
 ```none
 cogito => sum.
 ```
-# Other symbols the HTML and TeX export will recognize
+# Other symbols the TeX and HTML export will recognize
 
 | | | |
 |---|---|---|
