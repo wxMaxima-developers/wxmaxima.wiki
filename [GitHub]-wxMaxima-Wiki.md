@@ -64,6 +64,8 @@ More or less, you can also use the `Markdown Here Cheatsheet` as a quick referen
 
 If you need very fancy stuff you can also take a look at the editing options provided by [https://www.mediawiki.org/wiki/Help:Contents](https://www.mediawiki.org/wiki/Help:Contents). Just keep in mind, GitHub is limiting the possibilities.
 
+If you need a easy go on tables you can use a markdown table generator as [https://www.tablesgenerator.com/markdown_tables](https://www.tablesgenerator.com/markdown_tables) (Sadly without an option to sort the content).
+
 ## Naming pages.
 1. Avoid "Story-telling".
 1. Try to choose a meaningful title (nearly like a sentence)
