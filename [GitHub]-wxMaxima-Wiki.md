@@ -162,27 +162,38 @@ Sadly, GitHub does not provide full blown wiki functionality and does not offer 
 /* The_best_highlights_for_wxMaxima_or_Maxima_code_that_GitHub_provides */
 ```
 ``````
-
+```javascript
+/* The_best_highlights_for_wxMaxima_or_Maxima_code_that_GitHub_provides */
+```
 ``````
 ```latex
 % LaTeX_and_TeX_highlights
 ```
 ``````
-
+```latex
+% LaTeX_and_TeX_highlights
+```
 ``````
 ```html
 <!-- html_highlights -->
 ```
 ``````
-
+```html
+<!-- html_highlights -->
+```
 ``````
 ```markdown
 markdown_highlights
 ```
 ``````
-
+```markdown
+markdown_highlights
+```
 ``````
 ```none
 No_highlights
 ```
 ``````
+```none
+No_highlights
+```
