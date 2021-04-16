@@ -42,6 +42,18 @@ Keep in mind:
   wxMaxima has a global community and often users do not understand English as good as you do.
   Therefore try to use a short but pregnant language. Structure content to avoid confusion.
 
+## Language
+As wxMaxima has a global community, parts of the wxMaxima Wiki may will get translated into other languages.
+In English the personal pronoun "You" applies to the personal and formal language form.
+When translating content, the desired form (personal or formal) can only be guessed.
+Sometimes this does not matter to the reader, sometimes a reader likes a personal form or he thinks it is not polite.
+In short: To get around this problematic, just avoid the use of any personal pronouns.
+
+### Example
+* Bad: `You can click a button to archive some thing.`
+* Better: `The specific button will do a specific thing.`
+* Translates to german as: `Der spezifische Knopf wird eine spezifische Sache erledigen.`
+
 ## wxMaxima Wiki markup
 wxMaxima Wiki is using the functionality provided by GitHub.
 Sadly, GitHub does not provide full blown wiki functionality.
