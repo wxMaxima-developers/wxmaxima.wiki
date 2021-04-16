@@ -10,3 +10,5 @@ A `64-bit` `SBCL` version running on Windows can be instructed to use more than 
 
 # Possible cure
 One way to provide Maxima (and thus `SBCL`) with command line parameters is the `Additional parameters for Maxima` field of wxMaxima’s configuration dialogue.
+
+![SBCL memory](https://raw.githubusercontent.com/wxMaxima-developers/wxmaxima/main/info/sbclMemory.png)
